@@ -1,0 +1,1 @@
+problema y todas las soluciones intentadas, imagnes are cool
