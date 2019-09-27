@@ -1,0 +1,1 @@
+entradas, salidas, que hace
